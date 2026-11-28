@@ -169,6 +169,7 @@ The repositories marked with ⭐️ are compatible with the latest version of In
 * [Kraken Whispers](https://www.aricmcbay.org/kw/) - a browser-based text adventure
 * [Automated Border City](https://maurovanetti.itch.io/abc) (English/Italian)
 * [Experimenting With Knives](https://worldenddisk.itch.io/experimenting-with-knives)
+* [Oops! I'm Just Here to Fix the Wi-Fi](https://oopswifi.github.io/en/) (English/Chinese) - a browser dating-show comedy; the prologue and first episode are free to play
 
 #### Game jams, competitions, experiments and demos
 
