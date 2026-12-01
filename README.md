@@ -47,6 +47,7 @@ The repositories marked with ⭐️ are compatible with the latest version of In
 ### Analysis and visualisation
 
 - [graphink](https://yannick-lohse.fr/graphink/) - A graphing tool for visualising ink by the creator of inkjs (deprecated)
+- [Ink Story Visualizer by Miro](https://github.com/mirhanaslan518-spec/Ink-Story-Visualizer-by-Miro) - A visualizer that draws the story as a storyboard for `.ink` narrative scripts. 
 
 ### Editors and extensions
 
