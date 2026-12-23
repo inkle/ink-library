@@ -59,6 +59,7 @@ The repositories marked with ⭐️ are compatible with the latest version of In
 - [Yarn Editor](https://blurymind.github.io/YarnClassic/) - A Pwa Desktop/Mobile 📱💻 app that can author, play and compile ink files via the inklecate wasm port and inkjs.
 - [VisualInk](https://visualink.mavnn.eu/) - A website for creating and sharing visual novels with ink, focussed on first time writers and quick prototyping.
 - [InkVisualEditor](https://github.com/ifishbw/Ink-Visual-Editor) - A full visual editor for editting raw ink on a node based flowmap built for complex multifile projects, along with a full debugger.
+- [RPG Story Toolkit](https://rpgstorytoolkit.com/ink-yarn) - A story and game data editor: write dialogue line by line, grouped by speaker and scene beside your game's characters and items, and save it as ink (one knot per scene, the speaker as a tag).
 
 #### Atom extensions
 
